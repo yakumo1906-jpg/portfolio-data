@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market data status</title>
+<style>
+:root{--bg:#f8fafc;--fg:#0f172a;--mut:#64748b;--ok:#166534;--bad:#991b1b;--card:#fff;--line:#e2e8f0}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--fg:#e2e8f0;--mut:#94a3b8;--ok:#4ade80;--bad:#f87171;--card:#111a2e;--line:#22304d}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif;padding:24px;max-width:900px;margin-inline:auto}
+h1{font-size:20px;margin:0 0 4px}p{color:var(--mut);margin:0 0 16px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:20px}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:14px}th{color:var(--mut);font-weight:600}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+</style></head><body>
+<h1>Market data status</h1><p id="gen">Loading…</p>
+<table id="status"><thead><tr><th>Source</th><th>Result</th></tr></thead><tbody></tbody></table>
+<table id="vals"><thead><tr><th>Item</th><th>Value</th><th>Detail</th></tr></thead><tbody></tbody></table>
+<script>
+const fmt=(v)=>typeof v==="number"?(Math.abs(v)<1?v.toFixed(4):v.toLocaleString(undefined,{maximumFractionDigits:2})):v;
+fetch("data/latest.json?"+Date.now()).then(r=>r.json()).then(d=>{
+  document.getElementById("gen").textContent="Last update: "+d.generated_utc;
+  const sb=document.querySelector("#status tbody");
+  Object.entries(d.status).forEach(([k,v])=>{const tr=sb.insertRow();tr.insertCell().textContent=k;const c=tr.insertCell();c.textContent=v==="ok"?"OK":v;c.className=v==="ok"?"ok":"bad";});
+  const vb=document.querySelector("#vals tbody");
+  const add=(n,o,extra)=>{const tr=vb.insertRow();tr.insertCell().textContent=n;tr.insertCell().textContent=fmt(o.price??o.value);tr.insertCell().textContent=extra;};
+  Object.entries(d.prices).forEach(([k,o])=>add(k,o,(o.currency||"")+(o.vs_dma200!=null?"  |  vs 200-day "+(o.vs_dma200*100).toFixed(1)+"%":"")+(o.asof?"  |  "+o.asof:"")));
+  Object.entries(d.crypto).forEach(([k,o])=>add(k,o,"USD"+(o.vs_dma200!=null?"  |  vs 200-day "+(o.vs_dma200*100).toFixed(1)+"%":"")));
+  Object.entries(d.macro).forEach(([k,o])=>add(k,o,(o.date||"")+(o.stance?"  |  "+o.stance:"")));
+}).catch(e=>{document.getElementById("gen").textContent="No data yet: run the workflow once (see README).";});
+</script></body></html>
