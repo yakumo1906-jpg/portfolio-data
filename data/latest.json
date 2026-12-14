@@ -1,0 +1,189 @@
+{
+ "generated_utc": "2026-12-14 08:20 UTC",
+ "prices": {
+  "VWRA": {
+   "symbol": "VWRA.L",
+   "price": 178.12,
+   "currency": "USD",
+   "asof": "2026-12-14 08:05 UTC",
+   "days_of_history": 253,
+   "dma200": 185.4681996154785,
+   "vs_dma200": -0.03961972796799207
+  },
+  "IWVL": {
+   "symbol": "IWVL.L",
+   "price": 74.22,
+   "currency": "USD",
+   "asof": "2026-12-14 08:05 UTC",
+   "days_of_history": 253,
+   "dma200": 75.77487529754639,
+   "vs_dma200": -0.020519668180789985
+  },
+  "IB01": {
+   "symbol": "IB01.L",
+   "price": 122.977,
+   "currency": "USD",
+   "asof": "2026-12-14 08:05 UTC",
+   "days_of_history": 253,
+   "dma200": 121.22688446044921,
+   "vs_dma200": 0.014436694858076304
+  },
+  "IWDA": {
+   "symbol": "IWDA.L",
+   "price": 136.69,
+   "currency": "USD",
+   "asof": "2026-12-14 08:05 UTC",
+   "days_of_history": 253,
+   "dma200": 141.26430011749267,
+   "vs_dma200": -0.032381147350662
+  },
+  "ISLN": {
+   "symbol": "ISLN.L",
+   "price": 40.955,
+   "currency": "USD",
+   "asof": "2026-12-14 08:05 UTC",
+   "days_of_history": 253,
+   "dma200": 61.23920623779297,
+   "vs_dma200": -0.3312290848289089
+  },
+  "GOLD_FUT": {
+   "symbol": "GC=F",
+   "price": 3715.8,
+   "currency": "USD",
+   "asof": "2026-12-14 08:10 UTC",
+   "days_of_history": 251,
+   "dma200": 4340.968498535156,
+   "vs_dma200": -0.14401590307465184
+  },
+  "SILVER_FUT": {
+   "symbol": "SI=F",
+   "price": 43.035,
+   "currency": "USD",
+   "asof": "2026-12-14 08:10 UTC",
+   "days_of_history": 251,
+   "dma200": 64.6216947555542,
+   "vs_dma200": -0.3340471777660836
+  },
+  "EURUSD": {
+   "symbol": "EURUSD=X",
+   "price": 1.0767,
+   "currency": "USD",
+   "asof": "2026-12-14 08:20 UTC",
+   "days_of_history": 259,
+   "dma200": 1.1436864233016968,
+   "vs_dma200": -0.05857062035266136
+  },
+  "GBPUSD": {
+   "symbol": "GBPUSD=X",
+   "price": 1.2895,
+   "currency": "USD",
+   "asof": "2026-12-14 08:20 UTC",
+   "days_of_history": 259,
+   "dma200": 1.3367356377840043,
+   "vs_dma200": -0.035336559038935955
+  },
+  "SPX": {
+   "symbol": "^GSPC",
+   "price": 7066.17,
+   "currency": "USD",
+   "asof": "2026-12-11 21:39 UTC",
+   "days_of_history": 251,
+   "dma200": 7374.050961914062,
+   "vs_dma200": -0.04175194387782566
+  }
+ },
+ "crypto": {
+  "BTC": {
+   "price": 47269.7204512861,
+   "currency": "USD",
+   "days_of_history": 211,
+   "dma200": 69580.6056659682,
+   "vs_dma200": -0.320648045545748
+  },
+  "HBAR": {
+   "price": 0.04792674161729648,
+   "currency": "USD",
+   "days_of_history": 211,
+   "dma200": 0.07357638772859125,
+   "vs_dma200": -0.3486124679824082
+  }
+ },
+ "macro": {
+  "HYOAS": {
+   "value": 0.0376,
+   "date": "2026-12-10",
+   "series": "BAMLH0A0HYM2"
+  },
+  "TIPS10": {
+   "value": 0.027999999999999997,
+   "date": "2026-12-10",
+   "series": "DFII10"
+  },
+  "M2YOY": {
+   "value": 0.0589342,
+   "date": "2026-10-01",
+   "series": "M2SL"
+  },
+  "CPI_YOY": {
+   "value": 0.0373251,
+   "date": "2026-11-01",
+   "series": "CPIAUCSL"
+  },
+  "FEDFUNDS": {
+   "value": 0.0388,
+   "date": "2026-11-01",
+   "series": "FEDFUNDS"
+  },
+  "UST10": {
+   "value": 0.0493,
+   "date": "2026-12-10",
+   "series": "DGS10"
+  },
+  "M2_LEVEL": {
+   "value": 23.532799999999998,
+   "date": "2026-10-01",
+   "unit": "USD trillions",
+   "series": "M2SL"
+  },
+  "FEDBS": {
+   "value": 6.743107,
+   "date": "2026-12-09",
+   "unit": "USD trillions",
+   "change_13w": 0.000369105567307626,
+   "stance": "Neutral / reserve management",
+   "series": "WALCL"
+  },
+  "SP500": {
+   "value": 7066.17,
+   "date": "2026-12-11",
+   "dma200": 7374.05095,
+   "vs_dma200": -0.041751942329609215,
+   "series": "SP500"
+  }
+ },
+ "status": {
+  "yahoo:VWRA": "ok",
+  "yahoo:IWVL": "ok",
+  "yahoo:IB01": "ok",
+  "yahoo:IWDA": "ok",
+  "yahoo:ISLN": "ok",
+  "yahoo:GOLD_SPOT": "error: <HTTPError 404: 'Not Found'>",
+  "yahoo:SILVER_SPOT": "error: <HTTPError 404: 'Not Found'>",
+  "yahoo:GOLD_FUT": "ok",
+  "yahoo:SILVER_FUT": "ok",
+  "yahoo:EURUSD": "ok",
+  "yahoo:GBPUSD": "ok",
+  "yahoo:SPX": "ok",
+  "coingecko:BTC": "ok",
+  "coingecko:HBAR": "ok",
+  "fred:HYOAS": "ok",
+  "fred:TIPS10": "ok",
+  "fred:M2YOY": "ok",
+  "fred:CPI_YOY": "ok",
+  "fred:FEDFUNDS": "ok",
+  "fred:UST10": "ok",
+  "fred:M2_LEVEL": "ok",
+  "fred:FEDBS": "ok",
+  "fred:SP500": "ok"
+ }
+}
