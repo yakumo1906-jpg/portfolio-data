@@ -1,86 +1,86 @@
 {
- "generated_utc": "2026-12-18 08:00 UTC",
+ "generated_utc": "2026-12-18 08:49 UTC",
  "prices": {
   "VWRA": {
    "symbol": "VWRA.L",
-   "price": 178.22,
+   "price": 178.38,
    "currency": "USD",
-   "asof": "2026-12-17 19:06 UTC",
-   "days_of_history": 252,
-   "dma200": 185.47049964904784,
-   "vs_dma200": -0.039092468412860404
+   "asof": "2026-12-18 08:33 UTC",
+   "days_of_history": 253,
+   "dma200": 185.50459968566895,
+   "vs_dma200": -0.03840659313969219
   },
   "IWVL": {
    "symbol": "IWVL.L",
-   "price": 74.44,
+   "price": 74.15,
    "currency": "USD",
-   "asof": "2026-12-17 16:35 UTC",
-   "days_of_history": 252,
-   "dma200": 75.85852529525756,
-   "vs_dma200": -0.018699616025178
+   "asof": "2026-12-18 08:32 UTC",
+   "days_of_history": 253,
+   "dma200": 75.91107530593872,
+   "vs_dma200": -0.023199187982006375
   },
   "IB01": {
    "symbol": "IB01.L",
    "price": 123.08,
    "currency": "USD",
-   "asof": "2026-12-18 07:45 UTC",
-   "days_of_history": 252,
-   "dma200": 121.2618999862671,
-   "vs_dma200": 0.014993167795810614
+   "asof": "2026-12-18 08:33 UTC",
+   "days_of_history": 253,
+   "dma200": 121.2793999862671,
+   "vs_dma200": 0.014846709448898876
   },
   "IWDA": {
    "symbol": "IWDA.L",
-   "price": 136.77,
+   "price": 137.0,
    "currency": "USD",
-   "asof": "2026-12-17 18:05 UTC",
-   "days_of_history": 252,
-   "dma200": 141.275350151062,
-   "vs_dma200": -0.0318905608532879
+   "asof": "2026-12-18 08:33 UTC",
+   "days_of_history": 253,
+   "dma200": 141.30525012969971,
+   "vs_dma200": -0.0304677294420983
   },
   "ISLN": {
    "symbol": "ISLN.L",
-   "price": 40.932,
+   "price": 40.59,
    "currency": "USD",
-   "asof": "2026-12-17 16:35 UTC",
-   "days_of_history": 252,
-   "dma200": 60.84173120498657,
-   "vs_dma200": -0.3272380783825358
+   "asof": "2026-12-18 08:31 UTC",
+   "days_of_history": 253,
+   "dma200": 60.656093711853025,
+   "vs_dma200": -0.33081744114906353
   },
   "GOLD_FUT": {
    "symbol": "GC=F",
-   "price": 3689.4,
+   "price": 3686.6,
    "currency": "USD",
-   "asof": "2026-12-18 07:50 UTC",
+   "asof": "2026-12-18 08:39 UTC",
    "days_of_history": 252,
-   "dma200": 4311.59849609375,
-   "vs_dma200": -0.14430807893115594
+   "dma200": 4311.584497070313,
+   "vs_dma200": -0.1449547138633106
   },
   "SILVER_FUT": {
    "symbol": "SI=F",
-   "price": 42.875,
+   "price": 42.835,
    "currency": "USD",
-   "asof": "2026-12-18 07:50 UTC",
+   "asof": "2026-12-18 08:39 UTC",
    "days_of_history": 252,
-   "dma200": 63.79011478424072,
-   "vs_dma200": -0.3278739167499942
+   "dma200": 63.789914779663086,
+   "vs_dma200": -0.328498867760578
   },
   "EURUSD": {
    "symbol": "EURUSD=X",
-   "price": 1.0726,
+   "price": 1.0719,
    "currency": "USD",
-   "asof": "2026-12-18 07:59 UTC",
+   "asof": "2026-12-18 08:48 UTC",
    "days_of_history": 260,
-   "dma200": 1.1419992315769196,
-   "vs_dma200": -0.06076994594916696
+   "dma200": 1.1419957822561264,
+   "vs_dma200": -0.06138007105214094
   },
   "GBPUSD": {
    "symbol": "GBPUSD=X",
-   "price": 1.2792,
+   "price": 1.2782,
    "currency": "USD",
-   "asof": "2026-12-18 07:59 UTC",
+   "asof": "2026-12-18 08:48 UTC",
    "days_of_history": 260,
-   "dma200": 1.3355782181024551,
-   "vs_dma200": -0.04221259177358816
+   "dma200": 1.33557331264019,
+   "vs_dma200": -0.04295781601593496
   },
   "SPX": {
    "symbol": "^GSPC",
@@ -94,18 +94,18 @@
  },
  "crypto": {
   "BTC": {
-   "price": 44732.09745394781,
+   "price": 44614.41772077275,
    "currency": "USD",
    "days_of_history": 211,
-   "dma200": 69000.38769793126,
-   "vs_dma200": -0.35171237515685805
+   "dma200": 68999.79929926539,
+   "vs_dma200": -0.35341235519727465
   },
   "HBAR": {
-   "price": 0.046825698266087123,
+   "price": 0.04662404743348282,
    "currency": "USD",
    "days_of_history": 211,
-   "dma200": 0.07256597800992995,
-   "vs_dma200": -0.35471553543067413
+   "dma200": 0.07256496975576693,
+   "vs_dma200": -0.35748547004972075
   }
  },
  "macro": {
@@ -118,6 +118,11 @@
    "value": 0.0281,
    "date": "2026-12-16",
    "series": "DFII10"
+  },
+  "M2YOY": {
+   "value": 0.0589342,
+   "date": "2026-10-01",
+   "series": "M2SL"
   },
   "CPI_YOY": {
    "value": 0.0373251,
@@ -173,7 +178,7 @@
   "coingecko:HBAR": "ok",
   "fred:HYOAS": "ok",
   "fred:TIPS10": "ok",
-  "fred:M2YOY": "error: <HTTPError 500: 'Internal Server Error'>",
+  "fred:M2YOY": "ok",
   "fred:CPI_YOY": "ok",
   "fred:FEDFUNDS": "ok",
   "fred:UST10": "ok",
