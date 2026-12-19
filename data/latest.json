@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19 01:19 UTC",
+ "generated_utc": "2026-12-19 07:10 UTC",
  "prices": {
   "VWRA": {
    "symbol": "VWRA.L",
@@ -48,39 +48,39 @@
   },
   "GOLD_FUT": {
    "symbol": "GC=F",
-   "price": 3675.1,
+   "price": 3677.9,
    "currency": "USD",
    "asof": "2026-12-18 21:59 UTC",
-   "days_of_history": 252,
-   "dma200": 4311.526997070312,
-   "vs_dma200": -0.14761057915276077
+   "days_of_history": 251,
+   "dma200": 4311.54099609375,
+   "vs_dma200": -0.1469639269736338
   },
   "SILVER_FUT": {
    "symbol": "SI=F",
-   "price": 43.105,
+   "price": 43.139,
    "currency": "USD",
    "asof": "2026-12-18 21:59 UTC",
-   "days_of_history": 252,
-   "dma200": 63.7912647819519,
-   "vs_dma200": -0.32428052418557085
+   "days_of_history": 251,
+   "dma200": 63.78946977615357,
+   "vs_dma200": -0.32372850642306694
   },
   "EURUSD": {
    "symbol": "EURUSD=X",
-   "price": 1.0671,
+   "price": 1.0669,
    "currency": "USD",
-   "asof": "2026-12-18 22:29 UTC",
-   "days_of_history": 260,
-   "dma200": 1.1420014762878419,
-   "vs_dma200": -0.06558789795203646
+   "asof": "2026-12-19 05:34 UTC",
+   "days_of_history": 261,
+   "dma200": 1.1416183948516845,
+   "vs_dma200": -0.06544953654271812
   },
   "GBPUSD": {
    "symbol": "GBPUSD=X",
-   "price": 1.277,
+   "price": 1.2772,
    "currency": "USD",
-   "asof": "2026-12-18 22:29 UTC",
-   "days_of_history": 260,
-   "dma200": 1.3355783820152283,
-   "vs_dma200": -0.043859935743225
+   "asof": "2026-12-19 05:34 UTC",
+   "days_of_history": 261,
+   "dma200": 1.33534057199955,
+   "vs_dma200": -0.04353988279745735
   },
   "SPX": {
    "symbol": "^GSPC",
@@ -94,18 +94,18 @@
  },
  "crypto": {
   "BTC": {
-   "price": 46279.21403811302,
+   "price": 47051.24875498916,
    "currency": "USD",
    "days_of_history": 211,
-   "dma200": 68903.06377297733,
-   "vs_dma200": -0.3283431606090209
+   "dma200": 68906.92394656171,
+   "vs_dma200": -0.31717676453707233
   },
   "HBAR": {
-   "price": 0.04795026988168798,
+   "price": 0.04865631383795748,
    "currency": "USD",
    "days_of_history": 211,
-   "dma200": 0.07237548508274093,
-   "vs_dma200": -0.3374791225665653
+   "dma200": 0.07237901530252228,
+   "vs_dma200": -0.32775662069193834
   }
  },
  "macro": {
